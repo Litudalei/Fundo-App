@@ -1,0 +1,11 @@
+<app-header (toggleSidebar)="toggleSidebar()"></app-header>
+
+<div class="layout">
+
+  <app-sidenav [isOpen]="isSidebarOpen"></app-sidenav>
+
+  <div class="content">
+    <app-dashboard></app-dashboard>
+  </div>
+
+</div>

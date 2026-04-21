@@ -1,0 +1,28 @@
+<div class="create-note">
+
+  <input 
+    *ngIf="isExpanded"
+    [(ngModel)]="title"
+    placeholder="Title" />
+
+  <textarea 
+    [(ngModel)]="description"
+    placeholder="Take a note..."
+    (focus)="expand()">
+  </textarea>
+
+  <div class="icons" *ngIf="isExpanded">
+
+    <span class="material-icons">check_box</span>
+    <span class="material-icons">brush</span>
+    <span class="material-icons">notifications</span>
+    <span class="material-icons">person_add</span>
+    <span class="material-icons">image</span>
+    <span class="material-icons">archive</span>
+    <span class="material-icons">more_vert</span>
+
+    <button (click)="addNote()">Close</button>
+
+  </div>
+
+</div>

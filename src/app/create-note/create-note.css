@@ -1,0 +1,23 @@
+.create-note {
+  width: 500px;
+  margin: 20px auto;
+  padding: 10px;
+  background: #2d2f34;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+  color: white;  /* IMPORTANT */
+}
+
+.icons span {
+  display: inline-block;
+  font-size: 20px;
+  cursor: pointer;
+}

@@ -1,0 +1,27 @@
+<div class="dashboard">
+
+  <form [formGroup]="noteForm">
+
+    <div class="note-input" (click)="expandNote()">
+
+      <input 
+        *ngIf="isExpanded"
+        type="text"
+        placeholder="Title"
+        formControlName="title"
+      />
+
+      <textarea
+        placeholder="Take a note..."
+        formControlName="description"
+      ></textarea>
+
+      <div class="actions" *ngIf="isExpanded">
+        <button type="button" (click)="closeNote()">Close</button>
+      </div>
+
+    </div>
+
+  </form>
+
+</div>
